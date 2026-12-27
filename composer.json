@@ -1,0 +1,18 @@
+{
+  "name": "john-edison-sarmiento-jaimes/inmobot-crm-backend",
+  "description": "Backend PHP 8 para reglas deterministas de InmoBot CRM",
+  "type": "project",
+  "require": {
+    "php": ">=8.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "InmoBot\\": "backend-php/src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "John Edison Sarmiento Jaimes"
+    }
+  ]
+}
